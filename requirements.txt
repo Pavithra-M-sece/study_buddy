@@ -6,6 +6,6 @@ numpy
 pandas
 scikit-learn
 google-genai
-typdf
+pypdf
 langchain
 langchain-text-splitters
