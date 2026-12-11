@@ -1,6 +1,6 @@
 ollama
 matplotlib
-sentence-transformer
+sentence-transformers
 diffusers
 numpy
 pandas
