@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "pavithra", email = "pavithramanoharan981@gmail.com" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.13"
 dependencies = [
     "diffusers",
     "google-genai",
